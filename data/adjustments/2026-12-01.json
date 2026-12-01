@@ -1,0 +1,926 @@
+[
+  {
+    "name": "조상문",
+    "amount": 17319,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "오학서",
+    "amount": 17289,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이선이",
+    "amount": 16465,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이경민",
+    "amount": 15976,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "홍영선",
+    "amount": 15563,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "박정호",
+    "amount": 14291,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김성익",
+    "amount": 13566,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "강동화",
+    "amount": 13258,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "설정수",
+    "amount": 13100,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이해진",
+    "amount": 12453,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "조대영",
+    "amount": 12250,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "성현준",
+    "amount": 12115,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "박효정",
+    "amount": 12101,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "한동희",
+    "amount": 11939,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "현종옥",
+    "amount": 11905,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "장순형",
+    "amount": 11822,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "양호성",
+    "amount": 11616,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "강병택",
+    "amount": 11363,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김영관",
+    "amount": 10952,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "최현미",
+    "amount": 10924,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "정재현",
+    "amount": 10890,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "최민설",
+    "amount": 10881,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이도명",
+    "amount": 10148,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "조성우",
+    "amount": 10116,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "심유석",
+    "amount": 10039,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "허진용",
+    "amount": 9918,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "문용기(CAD팀)",
+    "amount": 9836,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "권준현",
+    "amount": 9825,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "홍세리",
+    "amount": 9415,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이강인",
+    "amount": 9082,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김병섭",
+    "amount": 8868,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이인수",
+    "amount": 8720,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김모현",
+    "amount": 8638,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "심용택",
+    "amount": 8595,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이덕하",
+    "amount": 8452,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김민수",
+    "amount": 8301,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이종훈",
+    "amount": 8275,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김수지",
+    "amount": 8216,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "박세욱",
+    "amount": 8058,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "박준호",
+    "amount": 7863,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "왕희찬",
+    "amount": 7548,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김광진",
+    "amount": 7527,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이성훈",
+    "amount": 7509,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "박현지",
+    "amount": 7495,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "정욱",
+    "amount": 7472,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "정세연",
+    "amount": 7431,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "최효림",
+    "amount": 7418,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "정나눔",
+    "amount": 7398,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이수경",
+    "amount": 7347,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "윤성혁",
+    "amount": 7268,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "전하영",
+    "amount": 7241,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김수형",
+    "amount": 7216,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "성열권",
+    "amount": 7199,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "최수지",
+    "amount": 7192,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "고동준",
+    "amount": 7171,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이원준",
+    "amount": 7087,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "조설미",
+    "amount": 7053,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "권상혁",
+    "amount": 6719,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "박성우",
+    "amount": 6610,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이슬",
+    "amount": 6584,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "채종현",
+    "amount": 6577,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김은량",
+    "amount": 6547,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "탁유석",
+    "amount": 6489,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "임도윤",
+    "amount": 6243,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "송두익",
+    "amount": 6181,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "신나래",
+    "amount": 6124,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김고운",
+    "amount": 6118,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "조현정",
+    "amount": 6082,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "정연석",
+    "amount": 6060,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "황성민",
+    "amount": 6054,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김은덕",
+    "amount": 5874,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "최형철",
+    "amount": 5605,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "금동위",
+    "amount": 5519,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이승환",
+    "amount": 5443,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "박초희",
+    "amount": 5313,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "최성훈",
+    "amount": 5111,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "문창훈",
+    "amount": 5034,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "강태민",
+    "amount": 4886,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "지현영",
+    "amount": 4868,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이지연",
+    "amount": 4822,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "박윤중",
+    "amount": 4799,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "노혜정",
+    "amount": 4730,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이원재",
+    "amount": 4559,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이건희",
+    "amount": 4500,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "도은정",
+    "amount": 4396,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "민유정",
+    "amount": 4336,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "조민경",
+    "amount": 4223,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "임병근",
+    "amount": 4178,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이건희(선행)",
+    "amount": 4038,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "허영",
+    "amount": 2945,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "유한새",
+    "amount": 2522,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김도윤",
+    "amount": 2515,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김태훈",
+    "amount": 2146,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이범희",
+    "amount": 2136,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이진헌",
+    "amount": 1312,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김수영",
+    "amount": 496,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "백종구",
+    "amount": 269,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "원덕재",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김종환",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김아나",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "심향욱",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "박정길",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "류영덕",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "유수옥",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "권혁",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "백승민",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김병수",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "한상규",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "추은혜",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이정환",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김정민",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김정규",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "조기명",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이현주",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "신승민",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김향민",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이소영",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김수민",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김진희",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "최종휘",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "강남현",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이도형",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "오승연",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김승환",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김덕원",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "윤현정",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "전지윤",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "윤경식",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "우효승",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이은숙",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "김이랑",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  },
+  {
+    "name": "이두리",
+    "amount": 0,
+    "period_start": "2026-12-01",
+    "observed_at": "2026-12-01T23:00:23.523712+09:00",
+    "quality": "inferred_period_total"
+  }
+]
