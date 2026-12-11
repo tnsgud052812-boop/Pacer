@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-10",
-  "cutoff": "2026-12-11T00:00:00+09:00",
-  "finalized_at": "2026-12-11T00:00:32.278825+09:00",
-  "source": "raw/2026/12/10/20261210T230033138786+0900_48562628300_a36e3efd3839.json.gz",
-  "source_commit": "e7536b81d753946b8d611abb2c76809f89b73d85",
-  "measured_at": "2026-12-10T23:00:34.094965+09:00",
+  "date": "2026-12-11",
+  "cutoff": "2026-12-12T00:00:00+09:00",
+  "finalized_at": "2026-12-12T00:00:59.996587+09:00",
+  "source": "raw/2026/12/11/20261211T230111110911+0900_48797782743_470793f28d0d.json.gz",
+  "source_commit": "296c66ecd753676fad2d54f3da2a9416590fc4c7",
+  "measured_at": "2026-12-11T23:01:12.413698+09:00",
   "observation_count": 24,
   "complete_observation_count": 24,
   "ambiguous_names": [
