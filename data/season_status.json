@@ -6,11 +6,11 @@
   "seasonId": "2026-09-01_2026-12-31",
   "startDate": "2026-09-01",
   "endDate": "2026-12-31",
-  "asOfDate": "2026-12-12",
-  "expectedDays": 103,
-  "availableDays": 103,
+  "asOfDate": "2026-12-13",
+  "expectedDays": 104,
+  "availableDays": 104,
   "missingDates": [],
-  "unknownValueCount": 5919,
+  "unknownValueCount": 6054,
   "unknownDates": [
     "2026-09-04",
     "2026-09-06",
@@ -86,7 +86,8 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
   ],
   "complete": false,
   "teams": [
@@ -119,5 +120,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-13T00:01:03.959529+09:00"
+  "generatedAt": "2026-12-14T00:01:05.348194+09:00"
 }
