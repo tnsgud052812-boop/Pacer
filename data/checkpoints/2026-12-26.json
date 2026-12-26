@@ -1,0 +1,694 @@
+{
+  "version": 1,
+  "date": "2026-12-26",
+  "cutoff": "2026-12-27T00:00:00+09:00",
+  "finalized_at": "2026-12-27T00:01:07.941564+09:00",
+  "source": "raw/2026/12/26/20261226T230106946607+0900_51958045076_e4a0bdc04902.json.gz",
+  "source_commit": "ee6452764c5a4d50880932aa5c49d5a244190fbc",
+  "measured_at": "2026-12-26T23:01:08.363820+09:00",
+  "observation_count": 24,
+  "complete_observation_count": 24,
+  "ambiguous_names": [
+    "강소이",
+    "고진환",
+    "이세훈"
+  ],
+  "status": "provisional",
+  "members": {
+    "이경민": {
+      "measured_total": 538680,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이수경": {
+      "measured_total": 443958,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "박정호": {
+      "measured_total": 385300,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이해진": {
+      "measured_total": 349822,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "조상문": {
+      "measured_total": 312479,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "박효정": {
+      "measured_total": 299291,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "원덕재": {
+      "measured_total": 296653,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김영관": {
+      "measured_total": 295054,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이강인": {
+      "measured_total": 294297,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "강동화": {
+      "measured_total": 291672,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "현종옥": {
+      "measured_total": 285154,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "설정수": {
+      "measured_total": 284618,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "최현미": {
+      "measured_total": 283740,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "최민설": {
+      "measured_total": 276639,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "금동위": {
+      "measured_total": 273920,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "성현준": {
+      "measured_total": 271861,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "홍영선": {
+      "measured_total": 271731,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "강병택": {
+      "measured_total": 260804,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "왕희찬": {
+      "measured_total": 259371,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "조대영": {
+      "measured_total": 247751,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김모현": {
+      "measured_total": 244844,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "홍세리": {
+      "measured_total": 244186,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "박현지": {
+      "measured_total": 237164,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "허진용": {
+      "measured_total": 233369,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "오학서": {
+      "measured_total": 231337,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이지연": {
+      "measured_total": 219848,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "최형철": {
+      "measured_total": 219734,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "조성우": {
+      "measured_total": 217386,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "정재현": {
+      "measured_total": 215537,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김고운": {
+      "measured_total": 214556,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "양호성": {
+      "measured_total": 214497,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "박준호": {
+      "measured_total": 210920,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "윤성혁": {
+      "measured_total": 210791,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이건희(선행)": {
+      "measured_total": 208580,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김광진": {
+      "measured_total": 207202,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "정연석": {
+      "measured_total": 205355,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이덕하": {
+      "measured_total": 203530,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "문용기(CAD팀)": {
+      "measured_total": 200403,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "강태민": {
+      "measured_total": 194973,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "황성민": {
+      "measured_total": 193117,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김병섭": {
+      "measured_total": 191793,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "성열권": {
+      "measured_total": 189754,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "심용택": {
+      "measured_total": 189065,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "박성우": {
+      "measured_total": 188844,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "심유석": {
+      "measured_total": 187158,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김수지": {
+      "measured_total": 187015,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이도명": {
+      "measured_total": 184693,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "조현정": {
+      "measured_total": 179773,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이성훈": {
+      "measured_total": 178754,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "장순형": {
+      "measured_total": 177476,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김수영": {
+      "measured_total": 173621,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김수형": {
+      "measured_total": 169282,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "조설미": {
+      "measured_total": 168303,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "권준현": {
+      "measured_total": 166386,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이종훈": {
+      "measured_total": 165285,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이현주": {
+      "measured_total": 163767,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이원재": {
+      "measured_total": 161164,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이슬": {
+      "measured_total": 158255,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "오승연": {
+      "measured_total": 158104,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "고동준": {
+      "measured_total": 157851,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "전하영": {
+      "measured_total": 157184,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이은숙": {
+      "measured_total": 155079,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "한동희": {
+      "measured_total": 153808,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이인수": {
+      "measured_total": 153342,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "탁유석": {
+      "measured_total": 153167,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "정욱": {
+      "measured_total": 151670,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김도윤": {
+      "measured_total": 149898,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "민유정": {
+      "measured_total": 148446,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "최성훈": {
+      "measured_total": 137373,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "문창훈": {
+      "measured_total": 137222,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이진헌": {
+      "measured_total": 137215,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "권상혁": {
+      "measured_total": 136624,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "박초희": {
+      "measured_total": 135748,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "박윤중": {
+      "measured_total": 134027,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "임도윤": {
+      "measured_total": 133200,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "임병근": {
+      "measured_total": 131656,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김병수": {
+      "measured_total": 131447,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김진희": {
+      "measured_total": 130673,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이선이": {
+      "measured_total": 129071,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "최수지": {
+      "measured_total": 124513,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "신나래": {
+      "measured_total": 124024,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "도은정": {
+      "measured_total": 123717,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "노혜정": {
+      "measured_total": 121967,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "조민경": {
+      "measured_total": 121894,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "송두익": {
+      "measured_total": 121662,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이승환": {
+      "measured_total": 120577,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김은덕": {
+      "measured_total": 119956,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김민수": {
+      "measured_total": 118614,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "윤현정": {
+      "measured_total": 118380,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이건희": {
+      "measured_total": 117714,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "지현영": {
+      "measured_total": 117708,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이원준": {
+      "measured_total": 117067,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "심향욱": {
+      "measured_total": 115004,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "허영": {
+      "measured_total": 114657,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김향민": {
+      "measured_total": 110555,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이범희": {
+      "measured_total": 107083,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "최종휘": {
+      "measured_total": 105153,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "박세욱": {
+      "measured_total": 104196,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "정세연": {
+      "measured_total": 103530,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "채종현": {
+      "measured_total": 99063,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "최효림": {
+      "measured_total": 95822,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "백종구": {
+      "measured_total": 92974,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "권혁": {
+      "measured_total": 88364,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김은량": {
+      "measured_total": 87769,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "정나눔": {
+      "measured_total": 87309,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김아나": {
+      "measured_total": 86360,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "박정길": {
+      "measured_total": 79619,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김수민": {
+      "measured_total": 67708,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김정규": {
+      "measured_total": 59989,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "추은혜": {
+      "measured_total": 53120,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이도형": {
+      "measured_total": 48729,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김성익": {
+      "measured_total": 46752,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "신승민": {
+      "measured_total": 45150,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김태훈": {
+      "measured_total": 44497,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "우효승": {
+      "measured_total": 30194,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "유한새": {
+      "measured_total": 2522,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김종환": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "류영덕": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "유수옥": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "백승민": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "한상규": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이정환": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김정민": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "조기명": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이소영": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "강남현": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김승환": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김덕원": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "전지윤": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "윤경식": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "김이랑": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "이두리": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "inferred_continuity"
+    },
+    "강소이": {
+      "measured_total": 0,
+      "period": "2026-10",
+      "quality": "ambiguous"
+    },
+    "고진환": {
+      "measured_total": 0,
+      "period": "2026-10",
+      "quality": "ambiguous"
+    },
+    "이세훈": {
+      "measured_total": 0,
+      "period": "2026-10",
+      "quality": "ambiguous"
+    }
+  }
+}
