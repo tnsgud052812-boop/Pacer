@@ -1,0 +1,694 @@
+{
+  "version": 1,
+  "date": "2027-01-01",
+  "cutoff": "2027-01-02T00:00:00+09:00",
+  "finalized_at": "2027-01-02T00:00:23.670130+09:00",
+  "source": "raw/2027/01/01/20270101T230023433775+0900_53148595759_1df77e3ebddb.json.gz",
+  "source_commit": "7e5b94025d56ab0c2422291dac19b3a22817faba",
+  "measured_at": "2027-01-01T23:00:23.911792+09:00",
+  "observation_count": 24,
+  "complete_observation_count": 24,
+  "ambiguous_names": [
+    "강소이",
+    "고진환",
+    "이세훈"
+  ],
+  "status": "provisional",
+  "members": {
+    "이경민": {
+      "measured_total": 646031,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이수경": {
+      "measured_total": 550188,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "박정호": {
+      "measured_total": 421517,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이해진": {
+      "measured_total": 417775,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "조상문": {
+      "measured_total": 357611,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이강인": {
+      "measured_total": 357073,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김영관": {
+      "measured_total": 351903,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "최현미": {
+      "measured_total": 348762,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "원덕재": {
+      "measured_total": 344809,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "박효정": {
+      "measured_total": 343768,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "현종옥": {
+      "measured_total": 330406,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "강병택": {
+      "measured_total": 326832,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "강동화": {
+      "measured_total": 326175,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "설정수": {
+      "measured_total": 324766,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "홍영선": {
+      "measured_total": 322383,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "성현준": {
+      "measured_total": 315942,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "최민설": {
+      "measured_total": 304500,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "금동위": {
+      "measured_total": 294120,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "조대영": {
+      "measured_total": 293286,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "왕희찬": {
+      "measured_total": 283796,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김모현": {
+      "measured_total": 283386,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "홍세리": {
+      "measured_total": 282388,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "오학서": {
+      "measured_total": 278237,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "박현지": {
+      "measured_total": 269620,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "윤성혁": {
+      "measured_total": 264443,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "허진용": {
+      "measured_total": 255004,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이지연": {
+      "measured_total": 252979,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "최형철": {
+      "measured_total": 251975,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김광진": {
+      "measured_total": 251665,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "조성우": {
+      "measured_total": 246623,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이건희(선행)": {
+      "measured_total": 246579,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "박준호": {
+      "measured_total": 246154,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "양호성": {
+      "measured_total": 244431,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이덕하": {
+      "measured_total": 241163,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "정재현": {
+      "measured_total": 234288,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김고운": {
+      "measured_total": 233125,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이현주": {
+      "measured_total": 232847,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "문용기(CAD팀)": {
+      "measured_total": 231152,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김수영": {
+      "measured_total": 227168,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "심유석": {
+      "measured_total": 223076,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "강태민": {
+      "measured_total": 220998,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "조현정": {
+      "measured_total": 220903,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "황성민": {
+      "measured_total": 220399,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "성열권": {
+      "measured_total": 217354,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "정연석": {
+      "measured_total": 216546,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "심용택": {
+      "measured_total": 216192,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김병섭": {
+      "measured_total": 215044,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이성훈": {
+      "measured_total": 213014,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김수지": {
+      "measured_total": 212759,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김수형": {
+      "measured_total": 209307,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "박성우": {
+      "measured_total": 208230,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "권준현": {
+      "measured_total": 203248,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "조설미": {
+      "measured_total": 194319,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "민유정": {
+      "measured_total": 194128,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이종훈": {
+      "measured_total": 194033,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이원재": {
+      "measured_total": 193273,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "탁유석": {
+      "measured_total": 186078,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "장순형": {
+      "measured_total": 185183,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이도명": {
+      "measured_total": 184693,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "고동준": {
+      "measured_total": 182045,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이슬": {
+      "measured_total": 179978,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "박초희": {
+      "measured_total": 177074,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "정욱": {
+      "measured_total": 173544,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이인수": {
+      "measured_total": 172818,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "한동희": {
+      "measured_total": 172723,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이선이": {
+      "measured_total": 168925,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "오승연": {
+      "measured_total": 168737,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이진헌": {
+      "measured_total": 168193,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김병수": {
+      "measured_total": 165972,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "문창훈": {
+      "measured_total": 164463,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김도윤": {
+      "measured_total": 164182,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "심향욱": {
+      "measured_total": 164150,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "전하영": {
+      "measured_total": 163043,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "임병근": {
+      "measured_total": 161519,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "박윤중": {
+      "measured_total": 160998,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "지현영": {
+      "measured_total": 159130,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김진희": {
+      "measured_total": 157277,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "임도윤": {
+      "measured_total": 156732,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이은숙": {
+      "measured_total": 155079,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "권상혁": {
+      "measured_total": 152767,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "최성훈": {
+      "measured_total": 151385,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "송두익": {
+      "measured_total": 148763,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "최수지": {
+      "measured_total": 146833,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "도은정": {
+      "measured_total": 146702,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "신나래": {
+      "measured_total": 145440,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "조민경": {
+      "measured_total": 142746,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이건희": {
+      "measured_total": 138705,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "노혜정": {
+      "measured_total": 137910,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김민수": {
+      "measured_total": 133495,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이승환": {
+      "measured_total": 132990,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김수민": {
+      "measured_total": 130591,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "허영": {
+      "measured_total": 128297,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이범희": {
+      "measured_total": 127815,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김은덕": {
+      "measured_total": 124730,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김향민": {
+      "measured_total": 122864,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "윤현정": {
+      "measured_total": 118380,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "권혁": {
+      "measured_total": 117617,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "정세연": {
+      "measured_total": 117601,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이원준": {
+      "measured_total": 117067,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "채종현": {
+      "measured_total": 115484,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "최효림": {
+      "measured_total": 111344,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "최종휘": {
+      "measured_total": 111088,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "백종구": {
+      "measured_total": 108326,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김은량": {
+      "measured_total": 106480,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "박세욱": {
+      "measured_total": 104196,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "정나눔": {
+      "measured_total": 87309,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김아나": {
+      "measured_total": 86360,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "박정길": {
+      "measured_total": 79619,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이도형": {
+      "measured_total": 73153,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김정규": {
+      "measured_total": 59989,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "추은혜": {
+      "measured_total": 53120,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김성익": {
+      "measured_total": 46752,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "신승민": {
+      "measured_total": 45205,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김태훈": {
+      "measured_total": 44497,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "우효승": {
+      "measured_total": 30194,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "유수옥": {
+      "measured_total": 28047,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "유한새": {
+      "measured_total": 2522,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김종환": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "류영덕": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "백승민": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "한상규": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이정환": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김정민": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "조기명": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이소영": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "강남현": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김승환": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김덕원": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "전지윤": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "윤경식": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "김이랑": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "이두리": {
+      "measured_total": 0,
+      "period": "2026-12",
+      "quality": "pending_month"
+    },
+    "강소이": {
+      "measured_total": 0,
+      "period": "2026-10",
+      "quality": "ambiguous"
+    },
+    "고진환": {
+      "measured_total": 0,
+      "period": "2026-10",
+      "quality": "ambiguous"
+    },
+    "이세훈": {
+      "measured_total": 0,
+      "period": "2026-10",
+      "quality": "ambiguous"
+    }
+  }
+}
